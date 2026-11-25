@@ -1,0 +1,32 @@
+FULL TIME TECHNOLOGY GROUP - SITE
+
+ESTRUTURA
+- index.html: página inicial
+- sobre.html: sobre a empresa
+- produtos.html: categorias de produtos com busca e contato via WhatsApp
+- servicos.html: serviços de informática
+- contato.html: formulário que prepara mensagem no WhatsApp
+- privacidade.html: política de privacidade (modelo inicial)
+- termos.html: termos de uso (modelo inicial)
+- assets/style.css: estilos responsivos
+- assets/script.js: menu, busca e ações do WhatsApp
+- robots.txt e sitemap.xml: arquivos iniciais para SEO técnico
+
+ANTES DE PUBLICAR
+1. Substitua SEUDOMINIO.com.br em robots.txt e sitemap.xml pelo domínio real.
+2. Configure o domínio e HTTPS na hospedagem.
+3. Atualize a lista de produtos com marcas, modelos, fotos, preços e estoque reais, se desejar vender diretamente.
+4. Revise Política de Privacidade e Termos de Uso de acordo com os processos reais da empresa.
+5. Teste telefone, WhatsApp, formulário, links e navegação em celular.
+6. Cadastre o site no Google Search Console e envie o endereço /sitemap.xml.
+7. Configure Perfil da Empresa no Google, caso a empresa atenda presencialmente.
+
+SEO
+O site inclui títulos e descrições únicos por página, hierarquia de títulos, links internos, layout responsivo, robots.txt e sitemap.xml. Isso ajuda a indexação, mas não garante posições específicas nos resultados de busca.
+
+CONTATO CADASTRADO
+Full Time Technology Group
+CNPJ: 18.160.268/0001-56
+Telefone: (21) 2621-4346
+Rua Evanir Pereira da Costa, 379, Lote 44, PAL 33116
+Padre Miguel, Rio de Janeiro/RJ - CEP 21815-280
